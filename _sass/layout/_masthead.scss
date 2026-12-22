@@ -79,3 +79,36 @@
   border-bottom: 2px solid var(--global-text-color);
   /* No need to repeat pointer-events and cursor here */
 }
+
+/* Site logo (inlined from _includes/logo.svg so it follows the active theme) */
+.greedy-nav .masthead__menu-item .masthead__logo,
+.greedy-nav .masthead__menu-item .masthead__logo:hover {
+  padding: 0;
+  border-bottom: 0;
+  color: #14212b;
+
+  &::before {
+    display: none;
+  }
+}
+
+.site-logo {
+  display: block;
+  height: 36px;
+  width: auto;
+
+  &__accent {
+    fill: #2f7f93;
+  }
+}
+
+html[data-theme="dark"] {
+  .greedy-nav .masthead__menu-item .masthead__logo,
+  .greedy-nav .masthead__menu-item .masthead__logo:hover {
+    color: #f4f7f9;
+  }
+
+  .site-logo__accent {
+    fill: #4cc3d6;
+  }
+}
